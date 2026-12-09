@@ -72,7 +72,7 @@ Have I Been Pwned (HIBP) is a free service operated by Troy Hunt that lets indiv
 
 Everything profiled for Have I Been Pwned is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/have-i-been-pwned/](https://apis.io/providers/have-i-been-pwned/)** — or go straight to one of the APIs or properties below.
 
-### APIs (21)
+### APIs (27)
 
 - [Have I Been Pwned API v3](https://apis.io/apis/have-i-been-pwned/api-v3/) — REST API for searching breached accounts, pastes, breach metadata, domain breach data, and stealer log entries. Authentication requires an hibp-api-key…
 - [Pwned Passwords API](https://apis.io/apis/have-i-been-pwned/pwned-passwords/) — Free, unauthenticated, k-anonymity-based API to check whether a password hash appears in the 800+ million record Pwned Passwords dataset. Clients submit the…
@@ -95,6 +95,12 @@ Everything profiled for Have I Been Pwned is published on APIs.io rather than in
 - [Have I Been Pwned Pastes API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-pastes-api/) — Lookup pastes referencing an email address.
 - [Have I Been Pwned Range Search API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-range-search-api/) — K-anonymity range search for password hashes.
 - [Have I Been Pwned Stealer Logs API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-stealer-logs-api/) — Search infostealer malware corpora by email or domain.
+- [Have I Been Pwned Account breaches API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-account-breaches-api/) — Search an account directly or use an email hash prefix. Start with a known test account before integrating real addresses.
+- [Have I Been Pwned Breach catalogue API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-breach-catalogue-api/) — Public breach metadata and data classes. No API key is required.
+- [Have I Been Pwned Domain searches API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-domain-searches-api/) — Search and list domains verified for your subscription, or remove a domain from your account.
+- [Have I Been Pwned Domain verification API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-domain-verification-api/) — Verify domain ownership with a DNS TXT record, a home page meta tag or an approval email before searching.
+- [Have I Been Pwned Pwned Passwords API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-pwned-passwords-api/) — Check password exposure using a hash prefix. Never send the password or its complete hash.
+- [Have I Been Pwned Subscription status API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-subscription-status-api/) — Inspect the capabilities and limits of your current subscription.
 
 ### Published properties
 
@@ -106,10 +112,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Have I Been Pwned Agentic Access](https://apis.io/agentic-access/have-i-been-pwned/have-i-been-pwned-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (19)
 
 The data models the API reads and writes.
 
+- [Breach](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-breach/)
+- [Breach_2](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-breach-2/)
+- [BreachName](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-breach-name/)
+- [BreachedAccountRangeEntry](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-breached-account-range-entry/)
+- [BreachedAccountRangeResult](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-breached-account-range-result/)
+- [DomainEmailVerificationRequest](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-email-verification-request/)
+- [DomainVerificationDnsTokenResponse](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-verification-dns-token-response/)
+- [DomainVerificationEmailRequest](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-verification-email-request/)
+- [DomainVerificationRequest](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-verification-request/)
+- [Paste](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-paste/)
+- [SubscribedDomain](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-subscribed-domain/)
+- [SubscriptionStatus](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-subscription-status/)
+- [TruncatedBreach](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-truncated-breach/)
 - [Breach](https://apis.io/schemas/have-i-been-pwned/hibp-breach/)
 - [BreachedAccountRangeEntry](https://apis.io/schemas/have-i-been-pwned/hibp-breached-account-range-entry/)
 - [Paste](https://apis.io/schemas/have-i-been-pwned/hibp-paste/)
@@ -188,11 +207,36 @@ Postman and Open Collection request collections.
 - [Have I Been Pwned API v3 Breached Accounts Breaches API](https://apis.io/collections/have-i-been-pwned/postman-have-i-been-pwned-breaches-api/)
 - …and 6 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (19)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Have I Been Pwned Breach Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-breach-api-phrasing-overlay/)
+- [Have I Been Pwned Breached Accounts Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-breached-accounts-api-phrasing-overlay/)
+- [Have I Been Pwned Breachedaccount Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-breachedaccount-api-phrasing-overlay/)
+- [Have I Been Pwned Breacheddomain Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-breacheddomain-api-phrasing-overlay/)
+- [Have I Been Pwned Breaches Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-breaches-api-phrasing-overlay/)
+- [Have I Been Pwned Data Classes Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-data-classes-api-phrasing-overlay/)
+- [Have I Been Pwned Domain Search Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-domain-search-api-phrasing-overlay/)
+- [Have I Been Pwned Domainverification Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-domainverification-api-phrasing-overlay/)
+- [Have I Been Pwned Latestbreach Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-latestbreach-api-phrasing-overlay/)
+- [Have I Been Pwned Pasteaccount Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-pasteaccount-api-phrasing-overlay/)
+- [Have I Been Pwned Pastes Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-pastes-api-phrasing-overlay/)
+- [Have I Been Pwned Range Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-range-api-phrasing-overlay/)
+- [Have I Been Pwned Range Search Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-range-search-api-phrasing-overlay/)
+- [Have I Been Pwned Stealer Logs Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-stealer-logs-api-phrasing-overlay/)
+- [Have I Been Pwned Stealerlogsbyemail Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-stealerlogsbyemail-api-phrasing-overlay/)
+- [Have I Been Pwned Stealerlogsbyemaildomain Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-stealerlogsbyemaildomain-api-phrasing-overlay/)
+- [Have I Been Pwned Stealerlogsbywebsitedomain Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-stealerlogsbywebsitedomain-api-phrasing-overlay/)
+- [Have I Been Pwned Subscribeddomains Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-subscribeddomains-api-phrasing-overlay/)
+- [Have I Been Pwned Subscription Api Phrasing Overlay](https://apis.io/overlays/have-i-been-pwned/have-i-been-pwned-subscription-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Have I Been Pwned — jsonschema rules](https://apis.io/rules/have-i-been-pwned/have-i-been-pwned-jsonschema-spectral-rules/)
+- [Have I Been Pwned API Rules](https://apis.io/rules/have-i-been-pwned/have-i-been-pwned-rules/)
 - [Have I Been Pwned — hibp rules](https://apis.io/rules/have-i-been-pwned/hibp-rules/)
 
 #### Security (3)
@@ -228,8 +272,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://haveibeenpwned.com)
 - [Documentation](https://haveibeenpwned.com/API/v3)
 - [Pricing](https://haveibeenpwned.com/API/Key)
-- [Support](https://haveibeenpwned.com/Contact)
+- [Support](https://support.haveibeenpwned.com/hc/en-au)
 - [Blog](https://www.troyhunt.com)
+- [Security](https://www.troyhunt.com/beg-bounties/)
 - [Terms of service](https://haveibeenpwned.com/API/v3#License)
 - [Privacy policy](https://haveibeenpwned.com/Privacy)
 - [GitHub](https://github.com/HaveIBeenPwned)
@@ -237,18 +282,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 47.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 50.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 56.3 |
+| Contract quality | 66.2 |
 | Contract governance | 27.3 |
-| Operational transparency | 28.9 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 34.5 |
-| Access clarity | 52.6 |
+| Access clarity | 55.3 |
 
-**Agent readiness 31.0** — agent-ready
+**Agent readiness 46.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -256,7 +301,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | partial |
@@ -264,15 +309,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
 
