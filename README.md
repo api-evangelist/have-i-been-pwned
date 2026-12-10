@@ -72,22 +72,11 @@ Have I Been Pwned (HIBP) is a free service operated by Troy Hunt that lets indiv
 
 Everything profiled for Have I Been Pwned is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/have-i-been-pwned/](https://apis.io/providers/have-i-been-pwned/)** — or go straight to one of the APIs or properties below.
 
-### APIs (27)
+### APIs (16)
 
 - [Have I Been Pwned API v3](https://apis.io/apis/have-i-been-pwned/api-v3/) — REST API for searching breached accounts, pastes, breach metadata, domain breach data, and stealer log entries. Authentication requires an hibp-api-key…
 - [Pwned Passwords API](https://apis.io/apis/have-i-been-pwned/pwned-passwords/) — Free, unauthenticated, k-anonymity-based API to check whether a password hash appears in the 800+ million record Pwned Passwords dataset. Clients submit the…
-- [Have I Been Pwned Breach API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-breach-api/) — The Breach API from Have I Been Pwned — 1 operation(s) for breach.
-- [Have I Been Pwned Breachedaccount API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-breachedaccount-api/) — The Breachedaccount API from Have I Been Pwned — 2 operation(s) for breachedaccount.
-- [Have I Been Pwned Breacheddomain API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-breacheddomain-api/) — The Breacheddomain API from Have I Been Pwned — 1 operation(s) for breacheddomain.
 - [Have I Been Pwned Breaches API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-breaches-api/) — The Breaches API from Have I Been Pwned — 1 operation(s) for breaches.
-- [Have I Been Pwned Domainverification API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-domainverification-api/) — The Domainverification API from Have I Been Pwned — 3 operation(s) for domainverification.
-- [Have I Been Pwned Latestbreach API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-latestbreach-api/) — The Latestbreach API from Have I Been Pwned — 1 operation(s) for latestbreach.
-- [Have I Been Pwned Pasteaccount API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-pasteaccount-api/) — The Pasteaccount API from Have I Been Pwned — 1 operation(s) for pasteaccount.
-- [Have I Been Pwned Range API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-range-api/) — The Range API from Have I Been Pwned — 1 operation(s) for range.
-- [Have I Been Pwned Stealerlogsbyemail API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-stealerlogsbyemail-api/) — The Stealerlogsbyemail API from Have I Been Pwned — 1 operation(s) for stealerlogsbyemail.
-- [Have I Been Pwned Stealerlogsbyemaildomain API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-stealerlogsbyemaildomain-api/) — The Stealerlogsbyemaildomain API from Have I Been Pwned — 1 operation(s) for stealerlogsbyemaildomain.
-- [Have I Been Pwned Stealerlogsbywebsitedomain API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-stealerlogsbywebsitedomain-api/) — The Stealerlogsbywebsitedomain API from Have I Been Pwned — 1 operation(s) for stealerlogsbywebsitedomain.
-- [Have I Been Pwned Subscribeddomains API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-subscribeddomains-api/) — The Subscribeddomains API from Have I Been Pwned — 1 operation(s) for subscribeddomains.
 - [Have I Been Pwned Subscription API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-subscription-api/) — The Subscription API from Have I Been Pwned — 1 operation(s) for subscription.
 - [Have I Been Pwned Breached Accounts API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-breached-accounts-api/) — Lookup breaches affecting an email address.
 - [Have I Been Pwned Data Classes API](https://apis.io/apis/have-i-been-pwned/have-i-been-pwned-data-classes-api/) — Enumerate classes of data exposed across breaches.
@@ -112,7 +101,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Have I Been Pwned Agentic Access](https://apis.io/agentic-access/have-i-been-pwned/have-i-been-pwned-agentic-access/)
 
-#### JSON Schema (19)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
@@ -124,6 +113,7 @@ The data models the API reads and writes.
 - [DomainEmailVerificationRequest](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-email-verification-request/)
 - [DomainVerificationDnsTokenResponse](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-verification-dns-token-response/)
 - [DomainVerificationEmailRequest](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-verification-email-request/)
+- [DomainVerificationMetaTagResponse](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-verification-meta-tag-response/)
 - [DomainVerificationRequest](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-domain-verification-request/)
 - [Paste](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-paste/)
 - [SubscribedDomain](https://apis.io/schemas/have-i-been-pwned/have-i-been-pwned-subscribed-domain/)
